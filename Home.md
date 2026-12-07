@@ -20,6 +20,10 @@ The README covers:
 - [[Permissions](https://github.com/reiyuchan/Unfurl#permissions)](https://github.com/reiyuchan/Unfurl#permissions)
 - [[Development and Build Instructions](https://github.com/reiyuchan/Unfurl#development)](https://github.com/reiyuchan/Unfurl#development)
 
+## User Guide
+
+- [[Quick Guide: User Interface](https://github.com/reiyuchan/Unfurl/wiki/Quick-Guide:-User-Interface)](https://github.com/reiyuchan/Unfurl/wiki/Quick-Guide:-User-Interface)
+
 ## Privacy
 
 - [[Privacy Policy]]
@@ -31,12 +35,11 @@ The README covers:
 - [[Report a Bug](https://github.com/reiyuchan/Unfurl/issues)](https://github.com/reiyuchan/Unfurl/issues)
 - [[Request a Feature](https://github.com/reiyuchan/Unfurl/issues)](https://github.com/reiyuchan/Unfurl/issues)
 
-<!---
 ## Downloads
 
-- [[Firefox Add-ons](https://github.com/reiyuchan/unfurl/wiki/Home/ADD_FIREFOX_AMO_URL)](ADD_FIREFOX_AMO_URL)
-- [[GitHub Releases](https://github.com/reiyuchan/Unfurl/releases)](https://github.com/reiyuchan/Unfurl/releases)
--->
+- Firefox Add-ons: soon...
+- [Releases](https://github.com/reiyuchan/Unfurl/releases)
+
 ---
 
 **Unfurl** · Every link deserves a preview.
