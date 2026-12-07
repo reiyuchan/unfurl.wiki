@@ -31,11 +31,12 @@ The README covers:
 - [[Report a Bug](https://github.com/reiyuchan/Unfurl/issues)](https://github.com/reiyuchan/Unfurl/issues)
 - [[Request a Feature](https://github.com/reiyuchan/Unfurl/issues)](https://github.com/reiyuchan/Unfurl/issues)
 
+<!---
 ## Downloads
 
 - [[Firefox Add-ons](https://github.com/reiyuchan/unfurl/wiki/Home/ADD_FIREFOX_AMO_URL)](ADD_FIREFOX_AMO_URL)
 - [[GitHub Releases](https://github.com/reiyuchan/Unfurl/releases)](https://github.com/reiyuchan/Unfurl/releases)
-
+-->
 ---
 
 **Unfurl** · Every link deserves a preview.
