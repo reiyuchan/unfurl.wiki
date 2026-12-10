@@ -37,7 +37,7 @@ The README covers:
 
 ## Downloads
 
-- Firefox Add-ons: soon...
+- [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/unfurl-extension/)
 - [Releases](https://github.com/reiyuchan/Unfurl/releases)
 
 ---
